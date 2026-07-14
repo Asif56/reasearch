@@ -25,7 +25,7 @@ def build_search_agent():
         tools=[web_search]
     )
 
-def build_scrap_agent():
+def build_reader_agent():
     return create_agent(
         model=llm,
         tools=[web_scrap]
